@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS garden_journal_db
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+CREATE TABLE plant_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    plant_name VARCHAR(255) CHARACTER SET utf8mb4 NOT NULL,
+    activity TEXT CHARACTER SET utf8mb4 NOT NULL,
+    logged_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
